@@ -1,0 +1,37 @@
+# 機密情報
+.credentials.json
+*.local
+
+# Claude Code内部ファイル
+ide/
+statsig/
+shell-snapshots/
+todos/
+projects/
+
+# Claude Code 自動生成ファイル（追加）
+debug/
+file-history/
+stats-cache.json
+
+# IDE・エディタ
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# その他一時ファイル
+*.log
+*.tmp
+*~
+
+# バックアップ・キャッシュ
+*.bak
+cache/
+telemetry/
+backups/
+plugins/
+sessions/
+mcp-needs-auth-cache.json
